@@ -2,7 +2,7 @@
 
 ## How to implement new parsing functions
 
-1. If it doesn't exist yet, create `qcname.py` where `qcname` is the label for the quantum chemistry software.
+1. If it doesn't exist yet, create `qcname.py` where `qcname` is the label for the quantum chemistry software. It will be called from `Parser.load_methods()` in `Parser.py`.
 2. Create a class for every method derived from the CCParser class `QCMethod`, for instance:
   
        class SCF(QCMethod):
