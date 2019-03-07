@@ -10,7 +10,7 @@
                super().__init__()
                self.hooks = {}
 3. Implement a new parsing function. All parsing functions must have two arguments:
-   * `l_index` - the line index
+   * `i` - the line index
    * `data` - the file content (`file.readlines()`)
 
    Such a function could look like this:
