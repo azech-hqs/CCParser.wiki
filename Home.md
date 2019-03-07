@@ -15,7 +15,7 @@
 
    Such a function could look like this:
 
-        def scf_energy(self, l_index, data):
+        def scf_energy(self, i, data):
             self.add_variable(self.func_name(), VarNames.scf_energy)
             return float(data[l_index].split()[-1])
 
